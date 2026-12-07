@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-07T11:11+09:00",
+  "updatedAt": "2026-12-07T14:11+09:00",
   "services": [
     {
       "id": "codex",
       "name": "Codex",
       "status": "ok",
-      "weeklyRemainingPct": 87,
+      "weeklyRemainingPct": 73,
       "weeklyResetAt": "2026-12-10T18:40:33+09:00",
-      "fiveHourRemainingPct": 100,
-      "fiveHourResetAt": "2026-12-07T16:11:03+09:00",
+      "fiveHourRemainingPct": 12,
+      "fiveHourResetAt": "2026-12-07T16:26:06+09:00",
       "subLimit": null
     },
     {
       "id": "claude-code",
       "name": "Claude Code",
       "status": "ok",
-      "weeklyRemainingPct": 64,
-      "weeklyResetAt": "2026-12-09T10:00:00.703402+00:00",
-      "fiveHourRemainingPct": 98,
-      "fiveHourResetAt": "2026-12-07T07:00:00.703374+00:00",
+      "weeklyRemainingPct": 56,
+      "weeklyResetAt": "2026-12-09T09:59:59.853795+00:00",
+      "fiveHourRemainingPct": 49,
+      "fiveHourResetAt": "2026-12-07T06:59:59.853770+00:00",
       "subLimit": null
     }
   ]
