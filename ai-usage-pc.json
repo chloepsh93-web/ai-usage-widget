@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:55+09:00",
+  "updatedAt": "2026-12-11T21:40+09:00",
   "services": [
     {
       "id": "codex",
@@ -8,18 +8,14 @@
       "weeklyRemainingPct": 100,
       "weeklyResetAt": "2026-12-18T11:17:06+09:00",
       "fiveHourRemainingPct": 100,
-      "fiveHourResetAt": "2026-12-11T22:55:39+09:00",
+      "fiveHourResetAt": "2026-12-12T02:41:00+09:00",
       "subLimit": null
     },
     {
       "id": "claude-code",
       "name": "Claude Code",
-      "status": "ok",
-      "weeklyRemainingPct": 100,
-      "weeklyResetAt": "2026-12-16T09:59:59.829577+00:00",
-      "fiveHourRemainingPct": 100,
-      "fiveHourResetAt": null,
-      "subLimit": null
+      "status": "unavailable",
+      "note": "토큰 만료 — Claude Code를 한 번 실행하면 갱신됨 (이 스크립트는 갱신하지 않음)"
     }
   ]
 }
