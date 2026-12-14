@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:42+09:00",
+  "updatedAt": "2026-12-14T23:11+09:00",
   "services": [
     {
       "id": "codex",
@@ -15,10 +15,10 @@
       "id": "claude-code",
       "name": "Claude Code",
       "status": "ok",
-      "weeklyRemainingPct": 91,
-      "weeklyResetAt": "2026-12-16T10:00:00.453912+00:00",
-      "fiveHourRemainingPct": 100,
-      "fiveHourResetAt": null,
+      "weeklyRemainingPct": 88,
+      "weeklyResetAt": "2026-12-16T10:00:00.016331+00:00",
+      "fiveHourRemainingPct": 86,
+      "fiveHourResetAt": "2026-12-14T17:30:00.016304+00:00",
       "subLimit": null
     }
   ]
