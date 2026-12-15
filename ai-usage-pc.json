@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:53+09:00",
+  "updatedAt": "2026-12-15T14:11+09:00",
   "services": [
     {
       "id": "codex",
@@ -7,8 +7,8 @@
       "status": "ok",
       "weeklyRemainingPct": 85,
       "weeklyResetAt": "2026-12-21T13:49:02+09:00",
-      "fiveHourRemainingPct": 98,
-      "fiveHourResetAt": "2026-12-15T06:45:32+09:00",
+      "fiveHourRemainingPct": 100,
+      "fiveHourResetAt": "2026-12-15T18:53:38+09:00",
       "subLimit": null
     },
     {
