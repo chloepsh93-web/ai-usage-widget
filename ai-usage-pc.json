@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T10:05+09:00",
+  "updatedAt": "2026-12-24T11:11+09:00",
   "services": [
     {
       "id": "codex",
       "name": "Codex",
       "status": "ok",
-      "weeklyRemainingPct": 63,
+      "weeklyRemainingPct": 61,
       "weeklyResetAt": "2026-12-28T14:52:57+09:00",
-      "fiveHourRemainingPct": 100,
-      "fiveHourResetAt": "2026-12-24T15:05:04+09:00",
+      "fiveHourRemainingPct": 89,
+      "fiveHourResetAt": "2026-12-24T15:25:46+09:00",
       "subLimit": null
     },
     {
